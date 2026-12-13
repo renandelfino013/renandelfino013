@@ -38,4 +38,4 @@ Consolidando fundamentos de backend e praticando testes automatizados com Jest.
 ## 💬 Contato
 
 📧 renancontaps@gmail.com
-💼 [linkedin.com/in/renandelfino](https://linkedin.com/in/renandelfino)
+💼 [linkedin.com/in/renandelfino](https://www.linkedin.com/in/renan-d-66997a337/)
